@@ -10,10 +10,15 @@ const Login = () => {
     
     <div className="flex h-screen w-full">
           <div className=" w-full h-full relative bg-gray-900 overflow-hidden">
+        <div className="absolute inset-0 bg-gradient-to-br from-teal-500/20 via-transparent to-orange-400" />
+        <div className="absolute -bottom-15 -right-15 w-[600px] h-[500px]
+                bg-red-500 rounded-full blur-3xl" />
+                <div className="absolute -bottom-40 -right-40 w-[500px] h-[700px]
+                bg-gray-900 rounded-full blur-3xl" />
 
-        {/* Subtle glow effect */}
-        <div className="absolute inset-0 bg-gradient-to-br from-teal-500/20 via-transparent to-orange-600/20" />
-
+<div className="absolute -bottom-40 -right-40 w-[500px] h-[500px]
+                bg-red-800 rounded-full blur-3xl" />      
+      
         <div className="relative z-10 p-10 flex justify-between text-gray-100">
         <div className="flex flex-col justify-between text-gray-100">
 
