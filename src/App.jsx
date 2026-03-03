@@ -23,7 +23,7 @@ function App() {
     <ThemeProvider>
       <Routes>
         <Route path="/" element={<Login />} />
-        <Route path="/" element={<Layout />} >
+        <Route element={<Layout />} >
         <Route path="/dashboard" element={<Dashboard />} />
         <Route path="/scans/:id" element={<ScanDetail />} />
         </Route>
